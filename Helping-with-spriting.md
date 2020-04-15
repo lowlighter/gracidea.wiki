@@ -1,5 +1,3 @@
-# Helping with spriting
-
 *Gracidea* works through spritesheets which have been ripped, reorganised and edited.
 If you want to help with providing sprites, here the things you'll need to know.
 
@@ -9,12 +7,16 @@ Spritesheets have the following properties :
 * 2px spacing
 * Tileset are stored [maps/*/tileset.textures.raw.png](https://github.com/lowlighter/gracidea/blob/master/maps/overworld/tileset.textures.raw.png)
 
+*Exemple of tileset :*
+
 ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/example-tiles.png)
 
-The missingno tiles represent each tile slot, that you can edit to create a new sprite.
+The missingno tiles (purple squares) represent each tile slot, that you can edit to create a new sprite.
 When this one has transparent pixels, it is required to clean up the missingno texture below.
 
 To prevent tile bleeding, [utils/tileset.js](https://github.com/lowlighter/gracidea/blob/master/utils/tileset.js) has been created which will extrude tiles and recompose the tileset.
+
+*Exemple of extruded and recomposed tileset :*
 
 ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/example-tiles-extruded.png)
 
