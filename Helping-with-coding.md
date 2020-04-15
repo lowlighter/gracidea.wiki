@@ -1,4 +1,3 @@
-# Helping with coding
 To help us with improving *Gracidea*, start by cloning this repository.
 Here is how the project is organized :  
 ```
