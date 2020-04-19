@@ -1,3 +1,5 @@
+### Create wild areas
+
 To make the map more lively, *Gracidea* generates *Pokémon* in wild areas. 
 
 These spawns areas are defined through object layer `21-wild-areas` with polygons.
@@ -12,6 +14,8 @@ Each wild area object must have the following properties :
 You can use the special property `max_creatures` to limit spawns.
 
 Note that dealing with complex polygons can be quite costly in terms of computations. To avoid performances issues, it is recommanded to make simpler and smaller shapes when possible. This is especially true for sea roads.
+
+### Watered wild areas
 
 For watered wild areas, you can use the following multipliers to scale probabilities for *Pokémon* which are normally encountered through fishing : 
 | Type      | %    |
