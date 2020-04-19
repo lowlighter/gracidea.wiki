@@ -1,3 +1,5 @@
+### Start mapping
+
 To help us with the *Pokémon* world mapping, you'll need to download and install [Tiled editor](https://www.mapeditor.org/).
 
 Start by cloning the repo and editing [maps/overworld/map.tmx](https://github.com/lowlighter/gracidea/tree/master/maps/overworld) with *Tiled*. Once you're ready to publish your work, just open a pull request, label it with the correct regions, and wait for it to be approved by reviewers.
@@ -8,7 +10,7 @@ It will then be merged to the *master* branch when everything is ready.
 
 ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/tiled-editor.png)
 
-# Layers
+### Layers
 | Layer name                     | Description and usage                                        | Example tiles          |
 | ------------------------------ | ------------------------------------------------------------ | ---------------------- |
 | 00-boundaries                  | Used to know world limits (not rendered)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/00-boundaries-tiles.png)                     |
