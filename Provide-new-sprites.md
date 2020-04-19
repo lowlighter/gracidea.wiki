@@ -1,3 +1,5 @@
+### Creating sprites for overworld
+
 *Gracidea* works through spritesheets which have been ripped, reorganised and edited.
 If you want to help with providing sprites, here the things you'll need to know.
 
@@ -56,3 +58,5 @@ Extruding       Done
 Composing       Done
 Saving          Done
 ```
+
+Note that handling conflicts for tiles spritesheet can be a bit though, so always keep a backup of what you modified, just in case.
