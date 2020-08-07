@@ -24,8 +24,8 @@ To prevent tile bleeding, [utils/tileset.js](https://github.com/lowlighter/graci
 
 To run this utilitary, you'll need to do the following : 
 ```bash
-npm install                 # Only needed the first time, to install dependancies
-npm run usprite-overworld   # Alias to build tileset
+npm install                  # Only needed the first time, to install dependancies
+npm run build-tileset-sprite # Alias to build tileset
 ```
 
 This will output something like below (this may take a bit of time) :
@@ -53,10 +53,12 @@ tileset => {
   options:  { mime: 'image/png', margin: 2, spacing: 2, extrusion: 1 }
 }
 
-PROCESSING :
+TILESET-SPRITE :
 Extruding       Done
 Composing       Done
 Saving          Done
 ```
+
+Since rebuilding tilesets is expensive, the hash of the previous generation is stored in metadata to avoid the script running when nothing has changed.
 
 Note that handling conflicts for tiles spritesheet can be a bit though, so always keep a backup of what you modified, just in case.
