@@ -36,3 +36,24 @@ gracidea
 ├── server                             │ Files related to server
 └── utils                              | Utilitaries scripts
 ```
+
+## Available scripts
+
+Use `npm run` to get a list of available utilitary scripts.
+
+| `npm run script`       | Description |
+| ---------------------- | ----------- |
+|`build`                 | Performs all builds |
+|`test`                  | Performs integrity tests |
+|`test-and-fix`          | Performs integrity tests (same tests that will be applied upon pull requests) and try to fix missing builds |
+|`start-dev`             | Start the server in a development environment. `.js` files will be served instead of their `.min.js` counterparts and the same goes for `tileset.textures.png`, which will be served as `tileset.textures.raw.png`. Browser cache should still be disabled to avoid issues |
+|`build-code`            | Transpile, bundle and minify the JavaScript code |
+|`build-sprite`          | Generate `.json` and textures for tilesets |
+|`build-tileset-sprite-*`| Generate textures for the given tileset. This can be pretty long based on textures size. It will basically apply reconstruct each tile to avoid bleeding by extruding them |
+
+
+
+
+
+
+
