@@ -12,7 +12,7 @@ It will then be merged to the *master* branch when everything is ready.
 
 ### Layers
 
-The following conventions are used to order tiles per layer and categorie.
+The following conventions are used to order tiles per layer and categorie :
 
 | Layer name                     | Description and usage                                        | Example tiles          |
 | ------------------------------ | ------------------------------------------------------------ | ---------------------- |
