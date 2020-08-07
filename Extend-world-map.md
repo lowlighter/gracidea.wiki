@@ -2,7 +2,7 @@
 
 To help us with the *Pokémon* world mapping, you'll need to download and install [Tiled editor](https://www.mapeditor.org/).
 
-Start by cloning the repo and editing [maps/overworld/map.tmx](https://github.com/lowlighter/gracidea/tree/master/maps/overworld) with *Tiled*. Once you're ready to publish your work, just open a pull request, label it with the correct regions, and wait for it to be approved by reviewers.
+Start by cloning the repo and editing [maps/overworld/map.tmx](https://github.com/lowlighter/gracidea/tree/master/maps/overworld) with *Tiled*. You'll need to export the map in `.json` format (`File > Export as`) to update your editions. Once you're ready to publish your work, just open a pull request, label it with the correct regions, and wait for it to be approved by reviewers.
 
 Don't forget to check [map revision](https://github.com/lowlighter/gracidea/labels/map%20revision) labelled pull requests to avoid redoing the same job as someone and prevents conflicts.
 
