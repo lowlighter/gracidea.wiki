@@ -11,6 +11,9 @@ It will then be merged to the *master* branch when everything is ready.
 ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/tiled-editor.png)
 
 ### Layers
+
+The following conventions are used to order tiles per layer and categorie.
+
 | Layer name                     | Description and usage                                        | Example tiles          |
 | ------------------------------ | ------------------------------------------------------------ | ---------------------- |
 | 00-boundaries                  | Used to know world limits (not rendered)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/00-boundaries-tiles.png)                     |
@@ -26,3 +29,4 @@ It will then be merged to the *master* branch when everything is ready.
 | 12-elements-lower              | Lower-level tiles (most of the tiles)                        | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/12-elements-lower-tiles.png)                 |
 | 13-elements-upper              | Upper-level tiles (roof tiles, treetops, etc.)               | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/13-elements-upper-tiles.png)                 |
 
+The sea is a special layer which is rendered through code rather than through the map definition, as it is costly to render such a big map with a lot of animated tiles. This is why it isn't present in the map file.
