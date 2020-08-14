@@ -17,12 +17,12 @@ The following conventions are used to order tiles per layer and categorie :
 
 | Layer name                     | Description and usage                                        | Example tiles          |
 | ------------------------------ | ------------------------------------------------------------ | ---------------------- |
-| 00-boundaries                  | Used to know world limits (not rendered)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/00-boundaries-tiles.png)                     |
-| 01-ground                      | Terrain type (grass, sand, etc.)                             | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/01-ground.png)                 |
-| 02-ground                      | Paths, delimitations between terrains, or relief             | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/02-ground.png)               |
-| 03-ground                      | Alternative ground layer                                     | ![](https://github.com/lowlighter/gracidea/tree/master/.github/WIKI/imgs/03-ground.png)                |
-| 11-elements                    | Ground-level tiles (flower, grass, etc.)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/11-elements.png)                |
-| 12-elements                    | Lower-level tiles (most of the tiles)                        | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/12-elements.png)                 |
-| 13-elements                    | Upper-level tiles (roof tiles, treetops, etc.)               | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/13-elements.png)                 |
+| 00-boundaries                  | Used to know world limits (not rendered)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/00-boundaries.png)  |
+| 01-ground                      | Terrain type (grass, sand, etc.)                             | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/01-ground.png)            |
+| 02-ground                      | Paths, delimitations between terrains, or relief             | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/02-ground.png)            |
+| 03-ground                      | Alternative ground layer                                     | ![](https://github.com/lowlighter/gracidea/tree/master/.github/WIKI/imgs/03-ground.png)            |
+| 11-elements                    | Ground-level tiles (flower, grass, etc.)                     | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/11-elements.png)          |
+| 12-elements                    | Lower-level tiles (most of the tiles)                        | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/12-elements.png)          |
+| 13-elements                    | Upper-level tiles (roof tiles, treetops, etc.)               | ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/13-elements.png)          |
 
 The sea is a special layer which is rendered through code rather than through the map definition, as it is costly to render such a big map with a lot of animated tiles. This is why it isn't present in the map file.
