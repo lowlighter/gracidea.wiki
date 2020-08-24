@@ -4,12 +4,31 @@ To help us with the *Pokémon* world mapping, you'll need to download and instal
 
 Start by cloning the repo and editing [maps/overworld/map.tmx](https://github.com/lowlighter/gracidea/tree/master/maps/overworld) with *Tiled*. You'll need to export the map in `.json` format (`File > Export as`) to update your editions. Once you're ready to publish your work, just open a pull request, label it with the correct regions, and wait for it to be approved by reviewers.
 
+You should **always** backup your editions to another file to ease the resolution of conflicts (see dedicated section below). 
+
 Don't forget to check [map revision](https://github.com/lowlighter/gracidea/labels/map%20revision) labelled pull requests to avoid redoing the same job as someone and prevents conflicts.
 
 The [@botlighter](https://github.com/botlighter) will post the diffs between your pull request change and the master branch with an additional link to visualize map diffs online.
 It will then be merged to the *master* branch when everything is ready. 
 
 ![](https://github.com/lowlighter/gracidea/blob/master/.github/WIKI/imgs/tiled-editor.png)
+
+### Solving conflicts
+
+Conflicts are occurring when multiple persons edited the same file at the same place. 
+Solving them in *Gracidea* is a bit tricky because maps file are not really user-friendly when viewed in text editors, and it will also corrupt the map file which will prevent *Tiled* to open the map.
+
+The following procedure will helps you to solve conflicts easily : 
+1. Make your editions in the `master` `map.tmx`
+2. **Before pulling/merging** remote changes, backup your editions to another file (like `map.bak.tmx`)
+3. Pull/merge remote changes
+4. If there are conflicts :  
+    1. Checkout your changes and restore the `map.tmx` to its current state on `master`
+    2. Open both the `map.tmx` and the file which contains your changes (like `map.bak.tmx`) 
+    3. Copy your editions from `map.bak.tmx` to `map.tmx` through *Tiled*
+    4. Save and export the `.json`
+5. Commit your changes
+6. Open/Update your pull request
 
 ### Layers
 
