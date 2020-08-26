@@ -9,6 +9,7 @@ Don't forget to check other pull requests to avoid redoing the same job as someo
 ### Coding rules
 
 * 2-spaced indentation
+* Comments block implies identation
 * No semi-colon (`;`) unless explicitly required, and no uneeded brackets (`{` and `}`) for simple conditions and loops
 * Simple names for variables, properties and methods. Why name it `renderThisWorldChunk()` in `Chunk.js` whereas `render()` do the trick ? One well-chosen word worths a thousand words. If this cannot be applied, maybe the code it means that your code is too complex and could be splitted in simpler pieces ? Use camel case in last resort.
 * Always use destructuring operator (`{...}`) for function and methods arguments, unless only one argument is expected. This avoids ordering problems.
