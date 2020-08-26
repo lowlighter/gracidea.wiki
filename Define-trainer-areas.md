@@ -1,4 +1,4 @@
-### Create trainers areas
+### Create trainer areas
 
 To make the map more lively, *Gracidea* generates trainer areas. 
 
