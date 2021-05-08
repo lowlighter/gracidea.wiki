@@ -1,4 +1,3 @@
-Here is how the project is organized :  
 ```
 gracidea
 ├── build                  │ Scripts to build data and sprites
